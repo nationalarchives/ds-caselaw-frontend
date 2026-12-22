@@ -11,7 +11,7 @@
   "author": "Tim Cowlishaw <tim@timcowlishaw.co.uk>",
   "license": "MIT",
   "dependencies": {
-    "@nationalarchives/frontend": "1.7.0"
+    "@nationalarchives/frontend": "1.9.1"
   },
   "devDependencies": {
     "stylelint": "18.2.0",
